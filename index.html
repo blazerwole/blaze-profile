@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLAZE — 抖音创作者个人主页</title>
+  <meta name="description" content="BLAZE 的个人主页。认识这位以可爱、有趣的小猫主题内容为特色的抖音创作者。">
+  <meta name="keywords" content="BLAZE, Blaze抖音, Blaze小猫, 抖音创作者">
+  <meta name="theme-color" content="#09090d">
+  <meta property="og:title" content="BLAZE — The Cat Vibe">
+  <meta property="og:description" content="A little cat cuteness. A lot of happiness.">
+  <style>
+    :root { --bg:#09090d; --panel:#14141b; --pink:#ff4d91; --muted:#a7a5b0; --line:#292833; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:#f7f5fa; font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1080px, 88%); margin:auto; }
+    header { height:76px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+    .brand { font-weight:900; letter-spacing:.22em; font-size:24px; text-decoration:none; }
+    nav { display:flex; gap:26px; color:var(--muted); font-size:13px; }
+    nav a { text-decoration:none; }
+    nav a:hover { color:var(--pink); }
+    .hero { min-height:590px; display:grid; place-items:center; text-align:center; position:relative; overflow:hidden;
+      background:radial-gradient(ellipse at 50% 40%, #382337 0%, #17121d 34%, #09090d 72%); }
+    .hero:before,.hero:after { content:""; position:absolute; width:220px; height:220px; border:1px solid #ffffff12; border-radius:50%; }
+    .hero:before { top:12%; left:-90px; } .hero:after { bottom:-120px; right:-50px; width:360px; height:360px; }
+    .hero-inner { position:relative; z-index:1; padding:70px 0; }
+    .eyebrow { color:var(--pink); font-size:11px; letter-spacing:.36em; font-weight:bold; }
+    h1 { font-size:clamp(64px,14vw,142px); line-height:.95; margin:22px 0; letter-spacing:.08em; font-weight:950; }
+    .sub { color:#d5ced9; font-size:clamp(14px,2vw,18px); line-height:1.9; letter-spacing:.08em; }
+    .cta { display:inline-block; margin-top:28px; padding:15px 27px; border-radius:4px; background:var(--pink); color:#160b12; text-decoration:none; font-size:12px; font-weight:900; letter-spacing:.13em; transition:.2s; }
+    .cta:hover { transform:translateY(-2px); box-shadow:0 10px 30px #ff4d9140; }
+    section { padding:88px 0; border-bottom:1px solid var(--line); }
+    .section-no { color:var(--pink); font-size:11px; letter-spacing:.3em; font-weight:bold; }
+    h2 { font-size:clamp(27px,5vw,42px); letter-spacing:.08em; margin:13px 0 20px; }
+    .copy { color:var(--muted); max-width:680px; line-height:2; font-size:16px; }
+    .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:30px; }
+    .tile { background:linear-gradient(145deg,#1d1b25,#111116); border:1px solid var(--line); padding:25px; min-height:130px; }
+    .tile strong { display:block; margin-bottom:10px; color:#fff; letter-spacing:.04em; }
+    .tile span { color:var(--muted); font-size:13px; line-height:1.8; }
+    .follow { background:linear-gradient(110deg,#21151f,#111116); border:1px solid #3b2635; padding:34px; margin-top:28px; }
+    footer { padding:30px 0 42px; color:#777480; font-size:12px; display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media(max-width:650px) {
+      header { height:auto; padding:20px 0; align-items:flex-start; gap:15px; flex-direction:column; }
+      nav { gap:17px; flex-wrap:wrap; }
+      .hero { min-height:510px; }
+      section { padding:64px 0; }
+      .tiles { grid-template-columns:1fr; }
+      .follow { padding:24px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#top">BLAZE.</a>
+    <nav aria-label="主导航">
+      <a href="#about">ABOUT</a>
+      <a href="#content">CONTENT</a>
+      <a href="#follow">DOUYIN</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="hero-inner wrap">
+        <div class="eyebrow">WELCOME TO THE WORLD OF BLAZE</div>
+        <h1>BLAZE</h1>
+        <div class="sub">A LITTLE CAT CUTENESS.<br>A LOT OF HAPPINESS.</div>
+        <a class="cta" href="https://v.douyin.com/2KekQC9HGmo/" target="_blank" rel="noopener noreferrer">VISIT BLAZE ON DOUYIN ↗</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-no">01 / ABOUT</div>
+        <h2>WHO IS BLAZE?</h2>
+        <p class="copy">Blaze 是一位抖音内容创作者，以可爱、有趣的小猫卖萌内容为特色。这里是认识 Blaze 的小小入口，欢迎来到这个充满轻松与欢乐的创作空间。</p>
+      </div>
+    </section>
+
+    <section id="content">
+      <div class="wrap">
+        <div class="section-no">02 / THE VIBE</div>
+        <h2>THE CAT VIBE.</h2>
+        <p class="copy">可爱的小猫、有趣的瞬间、轻松的日常。通过短视频分享快乐，让每一次浏览都多一点好心情。</p>
+        <div class="tiles">
+          <div class="tile"><strong>🐾 CUTE MOMENTS</strong><span>记录小猫可爱、俏皮的瞬间。</span></div>
+          <div class="tile"><strong>✦ FUN & PLAYFUL</strong><span>轻松有趣的内容，带来一点欢乐。</span></div>
+          <div class="tile"><strong>♡ DAILY JOY</strong><span>分享日常里的小小快乐。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="follow">
+      <div class="wrap">
+        <div class="section-no">03 / FOLLOW</div>
+        <h2>FIND BLAZE.</h2>
+        <p class="copy">想看更多作品？欢迎通过下方入口访问 Blaze 的抖音主页。</p>
+        <div class="follow">
+          <div class="eyebrow">DOUYIN CREATOR</div>
+          <h2 style="margin-bottom:8px">BLAZE</h2>
+          <p class="copy" style="margin-top:0">抖音号：qwertyuiopwb</p>
+          <a class="cta" href="https://v.douyin.com/2KekQC9HGmo/" target="_blank" rel="noopener noreferrer">OPEN DOUYIN PROFILE ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 BLAZE. PERSONAL CREATOR PAGE.</span>
+    <span>Unofficial personal profile · Links to Douyin</span>
+  </footer>
+</body>
+</html>
